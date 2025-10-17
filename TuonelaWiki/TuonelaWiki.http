@@ -1,0 +1,6 @@
+@TuonelaWiki_HostAddress = http://localhost:5254
+
+GET {{TuonelaWiki_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
